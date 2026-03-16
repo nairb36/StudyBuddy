@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /Users/bnair/Developer/claude_ws/project-StudyBuddy/backend && pip install --quiet mcp 2>&1 | tail -5)",
+      "Bash(ls -la /Users/bnair/Developer/claude_ws/project-StudyBuddy/backend/.venv/lib/python3.13/site-packages/mcp/server/ | grep -E \"\\\\.py$\")"
+    ]
+  }
+}

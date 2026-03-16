@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --sidebar-bg: #f8fafb;
+  --border: #e5e7eb;
+  --accent: #14b8a6;
+  --accent-hover: #0d9488;
+  --muted: #6b7280;
+  --card-bg: #ffffff;
+  --input-bg: #f3f4f6;
+}
+
+.dark {
+  --background: #0f1117;
+  --foreground: #e5e7eb;
+  --sidebar-bg: #161922;
+  --border: #2d3039;
+  --accent: #14b8a6;
+  --accent-hover: #2dd4bf;
+  --muted: #9ca3af;
+  --card-bg: #1c1f2b;
+  --input-bg: #1c1f2b;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Flashcard flip animation */
+.flip-card {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.flip-card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Message animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-appear {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
